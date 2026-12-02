@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">股票分析</string>
+    <!-- 只改这一行就能换服务器地址：本地调试填 http://192.168.8.7:8848，线上填公网地址 -->
+    <string name="start_url">http://47.96.165.134:8848</string>
+</resources>
