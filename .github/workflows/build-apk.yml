@@ -18,6 +18,16 @@ jobs:
           distribution: temurin
           java-version: '17'
 
+      - name: 补齐 Android SDK 组件
+        # runner 一般预装好了 platform 34；万一镜像更新掉了，这一步兜底，
+        # 否则报错信息会是 "Failed to find target with hash string android-34"，很难一眼看懂
+        run: |
+          SDKMANAGER=$(ls "$ANDROID_HOME"/cmdline-tools/*/bin/sdkmanager 2>/dev/null | head -1)
+          echo "sdkmanager: $SDKMANAGER"
+          if [ -n "$SDKMANAGER" ]; then
+            yes | "$SDKMANAGER" "platforms;android-34" "build-tools;34.0.0" > /dev/null 2>&1 || true
+          fi
+
       - name: 配置 Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
