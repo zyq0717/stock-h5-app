@@ -21,7 +21,7 @@
 ### 2. 把本项目推上去
 
 ```bash
-cd "$HOME/Documents/10 个人/01 股票分析/打包APK"
+cd "$HOME/Documents/10 个人/01 股票分析/个股分析H5/pack-android"
 git remote add origin https://github.com/<你的用户名>/stock-h5-app.git
 git push -u origin main
 ```
