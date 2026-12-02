@@ -11,7 +11,7 @@ android {
         minSdk = 24
         targetSdk = 34
         versionCode = 1
-        versionName = "1.0.0"       # 与 app.py 的 APP_VERSION 保持一致
+        versionName = "1.0.05"       # 与 app.py 的 APP_VERSION 保持一致
     }
 
     buildTypes {
